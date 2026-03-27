@@ -1,0 +1,39 @@
+#main {
+    width: 100%;
+    min-height: 100vh;
+    padding-bottom: 25px;
+    background-color:cadetblue;
+    display: flex;
+    flex-wrap:wrap;
+    flex-direction: column;
+}
+
+#addNotesBtn {
+    position: fixed;
+    background-color:rgb(20, 69, 70);
+    color: #ffffff;
+    padding: 7px;
+    border-radius: 24px;
+    margin-top: 24px;
+    transform: translate(30%, 210%);
+}
+
+h1 {
+    font-size: xx-large;
+    font-family: 'Times New Roman', Times, serif;
+    text-align: center;
+    transform: translateY(25%);
+}
+
+#titleContainer {
+    width: 75%;
+    height: 7%;
+    position: fixed;
+    display: flex;
+    flex-wrap: wrap;
+    flex-direction: column;
+    background-color:rgb(193, 222, 223);
+    border-radius: 24px;
+    transform: translate(15%, 15%);
+
+}
